@@ -1,0 +1,61 @@
+{
+  "name": "clareia",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.17",
+    "@expo/vector-icons": "^15.0.2",
+    "@hookform/resolvers": "^7.0.10",
+    "eslint": "^9.39.5",
+    "eslint-config-expo": "~58.0.4",
+    "expo": "~58.1.0",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-haptics": "~58.0.8",
+    "expo-linear-gradient": "~58.0.4",
+    "expo-linking": "~58.0.17",
+    "expo-router": "~58.0.33",
+    "expo-splash-screen": "~58.0.15",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-hook-form": "^7.92.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.30.1",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "^0.21.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22",
+    "@types/react": "~19.3.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "export:web": "expo export --platform web",
+    "export:android": "expo export --platform android",
+    "lint": "expo lint",
+    "format": "prettier --write src util tests",
+    "format:check": "prettier --check src util tests",
+    "check": "npm run lint && npm run typecheck && npm run format:check && npm test"
+  },
+  "private": true,
+  "description": "Controle de despesas com React Native, Expo e Firebase Realtime Database.",
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "11.0.10"
+    }
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  }
+}
